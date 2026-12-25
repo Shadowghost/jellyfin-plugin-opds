@@ -97,7 +97,11 @@ public class LinkDto
     [EditorBrowsable(EditorBrowsableState.Never)]
     public string? LengthStr
     {
-        get => Length?.ToString(CultureInfo.InvariantCulture);
+        get
+        {
+            return Length?.ToString(CultureInfo.InvariantCulture);
+        }
+
         set
         {
             switch (value)
@@ -134,7 +138,11 @@ public class LinkDto
     [EditorBrowsable(EditorBrowsableState.Never)]
     public string? UpdateTimeSTr
     {
-        get => UpdateTime?.ToString(CultureInfo.InvariantCulture);
+        get
+        {
+            return UpdateTime?.ToString(CultureInfo.InvariantCulture);
+        }
+
         set
         {
             switch (value)
